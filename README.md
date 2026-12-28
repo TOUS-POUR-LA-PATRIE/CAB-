@@ -3,8 +3,7 @@
 Application web et mobile développée par l'équipe **OCDN**.
 
 ## 🛠️ Technologies envisagées
-* **Mobile** : React Native / Expo
-* **Web** : [À préciser, ex. React / Next.js]
+* **Mobile** : React Native / Ex
 
 ## 🚀 Installation rapide
 1. Cloner le dépôt : `git clone https://github.com`
