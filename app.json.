@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "NIGEROI",
+    "slug": "nigeroi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.nigeroi.app"
+    }
+  }
+}
