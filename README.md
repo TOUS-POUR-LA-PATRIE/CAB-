@@ -1,4 +1,4 @@
-# CÅBÅNÖW
+# CÅB
 
 Application web et mobile développée par l'équipe **OCDN**.
 
