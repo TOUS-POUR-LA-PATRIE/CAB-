@@ -1,4 +1,4 @@
-# NOGEROI
+# NIGEROI 
 
 Application web et mobile développée par l'équipe **OCDN**.
 
@@ -11,5 +11,5 @@ Application web et mobile développée par l'équipe **OCDN**.
 3. Lancer le projet : `npm start`
 
 ## 👥 Équipe OCDN
-* Gestion de projet : Tableau GitHub Projects `CÅBÅNÖW - OCDN`
+* Gestion de projet : Tableau GitHub Projects `NIGEROI - OCDN`
 * 
